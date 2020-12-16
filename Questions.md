@@ -1,0 +1,1 @@
+1. Is assymetric pub/priv key pair suitable for encrypting msgs?
