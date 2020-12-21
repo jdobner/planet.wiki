@@ -1,4 +1,4 @@
 | Issue | Resolved by |
 | --- | --- |
-| Identity of consumer | TBA |
+| Identity of consumer | ConsumerIdentity |
 |Next | it |
