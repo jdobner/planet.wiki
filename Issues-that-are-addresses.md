@@ -1,7 +1,6 @@
 | Issue | Resolved by |
 | --- | --- |
-| Identity of consumer | (ConsumerIdentity) |
+| Identity of consumer | [Consumer Identity Process](Consumer+Identity+Process) |
 |Next | it |
 
 
-[TestMe]()
